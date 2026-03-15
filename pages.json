@@ -1,0 +1,98 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/study/study",
+			"style": {
+				"navigationBarTitleText": "学习"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/lesson/detail",
+			"style": {
+				"navigationBarTitleText": "学习详情"
+			}
+		},
+		{
+			"path": "pages/component-practice/index",
+			"style": {
+				"navigationBarTitleText": "组件练习"
+			}
+		},
+		{
+			"path": "pages/login-practice/index",
+			"style": {
+				"navigationBarTitleText": "登录页练习"
+			}
+		},
+		{
+			"path": "pages/list-practice/index",
+			"style": {
+				"navigationBarTitleText": "列表页练习",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/detail-practice/index",
+			"style": {
+				"navigationBarTitleText": "课程详情"
+			}
+		},
+		{
+			"path": "pages/request-practice/index",
+			"style": {
+				"navigationBarTitleText": "网络请求练习"
+			}
+		},
+		{
+			"path": "pages/storage-practice/index",
+			"style": {
+				"navigationBarTitleText": "本地缓存练习"
+			}
+		},
+		{
+			"path": "pages/uniui-practice/index",
+			"style": {
+				"navigationBarTitleText": "uni-ui组件库"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#2d6a73",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/study/study",
+				"text": "学习"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "我的"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

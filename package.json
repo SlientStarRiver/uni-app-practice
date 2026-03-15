@@ -1,0 +1,28 @@
+{
+  "name": "uniapp-demo",
+  "version": "1.0.0",
+  "description": "Uniapp demo project",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@dcloudio/uni-cli-i18n": "^2.0.2-4080720251210002",
+    "@dcloudio/uni-cli-shared": "^2.0.2-4080720251210002",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-alpha-3000020210521001",
+    "semver": "^7.7.4",
+    "vue": "^3.2.47",
+    "webpack": "^5.105.4"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0"
+  },
+  "keywords": [
+    "uni-app",
+    "vue",
+    "mp-weixin"
+  ],
+  "author": "",
+  "license": "MIT"
+}
